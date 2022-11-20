@@ -14,6 +14,7 @@ So far, _at least one `LexicalEntry`_ and _must only one `Entry`_ are used in th
 ### Examples of entries
 - Two pronunciations in one headword: `import`
 - crossReferenceMarkers: `stele`
+- Empty senses: `blubbery`
 
 ### Possible mistakes in the dictionaries
 #### en-us
