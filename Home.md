@@ -12,9 +12,10 @@
 So far, _at least one `LexicalEntry`_ and _must only one `Entry`_ are used in the Display trait for `HeadwordEntry`.
 
 ### Examples of entries
-- Two pronunciations in one headword: `import`
+- Two pronunciations for two lexical entries in one headword: `import`
 - crossReferenceMarkers: `stele`
-- Empty senses: `blubbery`
+- Empty senses: `blubbery`, `monolatrist`
+- Multiple pronunciations for the same lexical entry: `cuneiform`
 
 ### Possible mistakes in the dictionaries
 #### en-us
